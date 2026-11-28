@@ -26,6 +26,7 @@ pct_tip = data[:,6]
 slope, intercept, r_value, p_value, std_err = stats.linregress(bill, pct_tip)
 
 print_equation(slope, intercept, 'Bill ($)', 'PctTip (%)')
+#the equation of the line is: y = 0.04881243662941921 Bill ($)/PctTip (%) x+ 15.509648231754028 Bill ($)
 
 plt.plot(bill, pct_tip, 'o')
 plt.plot(bill, slope*bill + intercept)
